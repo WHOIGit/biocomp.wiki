@@ -29,8 +29,7 @@ What's an *alias*? In the Unix shell, it's shorthand for a command. I have two a
     more .bashrc
 
     alias soar="srun -N 1 -n 1 --mem=1G --time=01:00:00 --pty bash"
-    alias soar2="srun -p compute -N 1 --mem=1gb --time=02:00:00 --ntasks-per-node 2 
---pty bash"
+    alias soar2="srun -p compute -N 1 --mem=1gb --time=02:00:00 --ntasks-per-node 2 --pty bash"
 
 So when I log into Poseidon, I can type **soar** and launch a 1-hr long, interactive job to putz around on the server. If I wanted a longer job, I'd type **soar2**.
 
