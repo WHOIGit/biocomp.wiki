@@ -62,13 +62,15 @@ singularity shell /proj/omics/bioinfo/databases/nfx_singularity_cache/alphafold2
 
 
 
-Make an example file for your protein analyses. Here put it in $SCRATCH and made a new directory for output.
+Make an example file for your protein analyses. Here put it in $HOME and made a new directory for output in $SCRATCH.
 
 ```
 cd $SCRATCH
 pwd
 mkdir -p alphafold_test/
-vi alphafold_test.fasta
+
+cd $HOME
+vi alphafold_test.faa
 
 ```
 
@@ -81,7 +83,7 @@ singularity shell \
 /proj/omics/bioinfo/databases/nfx_singularity_cache/alphafold2.sif
 
 python3 /app/alphafold/run_alphafold.py \
---fasta_paths=$SCRATCH/alphafold_test.fasta \
+--fasta_paths=~/alphafold_test.faa \
 --max_template_date=2024-12-31 \
 --data_dir=/proj/omics/bioinfo/databases/alphafold2/ \
 --output_dir=$SCRATCH/alphafold_test/
