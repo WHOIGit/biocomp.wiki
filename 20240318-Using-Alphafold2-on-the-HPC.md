@@ -43,7 +43,7 @@ module load singularity
 singularity shell \
 	--cleanenv \
 	--bind="/proj/omics/,/scratch/${USER},/user/${USER}" \
-/proj/omics/bioinfo/databases/nfx_singularity_cache/alphafold2.sif
+	/proj/omics/bioinfo/databases/nfx_singularity_cache/alphafold2.sif
 ```
 
 
