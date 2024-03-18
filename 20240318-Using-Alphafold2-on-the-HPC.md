@@ -32,8 +32,9 @@ module load singularity
 
 4. Check that your profile in the container looks okay.
 
-
- `singularity exec --cleanenv /proj/omics/bioinfo/databases/nfx_singularity_cache/alphafold2.sif env`
+```
+ singularity exec --cleanenv /proj/omics/bioinfo/databases/nfx_singularity_cache/alphafold2.sif env
+```
 
 
 4a. Singularity one-liner:
