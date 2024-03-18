@@ -61,6 +61,34 @@ singularity shell /proj/omics/bioinfo/databases/nfx_singularity_cache/alphafold2
 
 
 
+
+Make an example file for your protein analyses. Here put it in $SCRATCH and made a new directory for output.
+
+```
+cd $SCRATCH
+pwd
+mkdir -p alphafold_test/
+vi alphafold_test.fasta
+
+```
+
+Let's try out the container. Here are two ways, first in a "shell format":
+
+```
+singularity shell \
+--cleanenv \
+--bind="/proj/omics/,/scratch/${USER},/user/${USER}" \
+/proj/omics/bioinfo/databases/nfx_singularity_cache/alphafold2.sif
+
+python3 /app/alphafold/run_alphafold.py \
+--fasta_paths=$SCRATCH/alphafold_test.fasta \
+--data_dir=/proj/omics/bioinfo/databases/alphafold2/ \
+--output_dir=$SCRATCH/alphafold_test/
+
+```
+
+
+
 ***
 
 ### Advanced uses
