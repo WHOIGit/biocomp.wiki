@@ -82,6 +82,7 @@ singularity shell \
 
 python3 /app/alphafold/run_alphafold.py \
 --fasta_paths=$SCRATCH/alphafold_test.fasta \
+--max_template_date=2024-12-31 \
 --data_dir=/proj/omics/bioinfo/databases/alphafold2/ \
 --output_dir=$SCRATCH/alphafold_test/
 
