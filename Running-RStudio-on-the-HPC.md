@@ -1,5 +1,7 @@
 **Author: Sharon Grim <sharon.grim@whoi.edu>**
 
+> Edited 2026-08-07: new HPC server, new R version documented here: [here](https://whoigit.github.io/biocomp/protocols/rstudio_hpc.html)
+
 ### Overview
 I created a shared directory for the MCG bioinformatics group, where I will deposit databases, software containers, and scripts for users. That is located at `/proj/omics/bioinfo/`
 
